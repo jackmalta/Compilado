@@ -1,0 +1,20 @@
+Se aventurar pelo código-fonte deste jogo pode ser uma experiencia perigosa.
+Leia-o por sua conta e risco, você foi avisado(a).
+
+Jogo criado por Oskar Henrique para a NoNeJam 8
+_________________________________________________________________________________________________________________________________________
+Todo o código-fonte e assets deste jogo são pertencentes ao domínio público, salvas as excessões abaixo, sendo estes assets de terceiros:
+
+Música do menu principal: [snd_menu_music]
+Mad Bossa - by Spring Spring - CC0
+https://opengameart.org/content/mad-bossa
+
+Música do jogo: [snd_main_music]
+Big Band Swaggin - by Eric Matias
+https://soundimage.org
+
+Sistema de outline para os textos:
+Outline System - by Krug
+https://marketplace.gamemaker.io/assets/11000/outline-system
+_________________________________________________________________________________________________________________________________________
+Aproveite bem o jogo e divirta-se.
